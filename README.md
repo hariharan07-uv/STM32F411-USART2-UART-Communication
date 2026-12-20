@@ -57,50 +57,49 @@ Assuming the USART2 peripheral clock is 16 MHz:
 
 **Baud Rate:**
 
-\[
+$$
 Baud\ Rate = 115200\ bps
-\]
+$$
 
 **USARTDIV Calculation:**
 
-\[
+$$
 USARTDIV = \frac{16,000,000}{16 \times 115200}
-\]
+$$
 
-\[
+$$
 USARTDIV = 8.6805
-\]
+$$
 
 **Mantissa:**
 
-\[
+$$
 Mantissa = 8
-\]
+$$
 
 **Fraction:**
 
-\[
+$$
 Fraction = round(0.6805 \times 16)
-\]
+$$
 
-\[
+$$
 Fraction = 11
-\]
+$$
 
 **Baud Rate Register (BRR):**
 
-\[
+$$
 BRR = (8 \times 16) + 11
-\]
+$$
 
-\[
+$$
 BRR = 139
-\]
+$$
 
-\[
+$$
 \boxed{BRR = 0x008B}
-\]
-
+$$
 ## UART Communication Parameters
 
 | Parameter | Configuration |
