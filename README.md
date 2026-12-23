@@ -163,7 +163,8 @@ STM32F411-USART2-UART-Communication/
 └── README.md
 ```
 ## Output
-![Uploading image.png…]()
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/1cfc3abb-ad37-41ee-8168-1b0b65dededc" />
+
 
 ## Learning Outcome
 
